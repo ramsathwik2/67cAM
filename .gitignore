@@ -1,0 +1,14 @@
+# Xcode
+*.xcuserdata/
+*.xcuserstate
+xcschemes/xcschememanagement.plist
+build/
+DerivedData/
+
+# macOS
+.DS_Store
+._*
+
+# Swift Package Manager
+.build/
+Package.resolved
